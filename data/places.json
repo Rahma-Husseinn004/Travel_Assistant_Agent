@@ -1,0 +1,798 @@
+[
+ {
+  "id": "giza_pyramids",
+  "name": "Giza Pyramids & Sphinx",
+  "city": "Giza",
+  "lat": 29.9792,
+  "lon": 31.1342,
+  "visit_hours": 3.0,
+  "price_egp": 700,
+  "open": "08:00-17:00",
+  "tags": [
+   "history",
+   "pyramids",
+   "iconic"
+  ]
+ },
+ {
+  "id": "great_pyramid_inside",
+  "name": "Inside the Great Pyramid",
+  "city": "Giza",
+  "lat": 29.9792,
+  "lon": 31.1342,
+  "visit_hours": 0.75,
+  "price_egp": 1500,
+  "open": "08:00-16:00",
+  "tags": [
+   "history",
+   "pyramids"
+  ]
+ },
+ {
+  "id": "gem",
+  "name": "Grand Egyptian Museum",
+  "city": "Giza",
+  "lat": 29.9946,
+  "lon": 31.1196,
+  "visit_hours": 4.0,
+  "price_egp": 1200,
+  "open": "09:00-18:00",
+  "tags": [
+   "history",
+   "museum",
+   "tutankhamun"
+  ]
+ },
+ {
+  "id": "saqqara",
+  "name": "Saqqara (Step Pyramid of Djoser)",
+  "city": "Giza",
+  "lat": 29.8713,
+  "lon": 31.2165,
+  "visit_hours": 2.5,
+  "price_egp": 600,
+  "open": "08:00-17:00",
+  "tags": [
+   "history",
+   "pyramids",
+   "tombs"
+  ]
+ },
+ {
+  "id": "dahshur",
+  "name": "Dahshur (Bent & Red Pyramids)",
+  "city": "Giza",
+  "lat": 29.808,
+  "lon": 31.206,
+  "visit_hours": 1.5,
+  "price_egp": 300,
+  "open": "08:00-16:00",
+  "tags": [
+   "history",
+   "pyramids"
+  ]
+ },
+ {
+  "id": "egyptian_museum",
+  "name": "Egyptian Museum (Tahrir)",
+  "city": "Cairo",
+  "lat": 30.0478,
+  "lon": 31.2336,
+  "visit_hours": 2.5,
+  "price_egp": 550,
+  "open": "09:00-17:00",
+  "tags": [
+   "history",
+   "museum"
+  ]
+ },
+ {
+  "id": "nmec",
+  "name": "National Museum of Egyptian Civilization",
+  "city": "Cairo",
+  "lat": 30.0081,
+  "lon": 31.248,
+  "visit_hours": 2.0,
+  "price_egp": 500,
+  "open": "09:00-17:00",
+  "tags": [
+   "history",
+   "museum",
+   "mummies"
+  ]
+ },
+ {
+  "id": "citadel",
+  "name": "Saladin Citadel & Muhammad Ali Mosque",
+  "city": "Cairo",
+  "lat": 30.0287,
+  "lon": 31.2599,
+  "visit_hours": 2.0,
+  "price_egp": 550,
+  "open": "08:00-17:00",
+  "tags": [
+   "islamic",
+   "history",
+   "views"
+  ]
+ },
+ {
+  "id": "khan_el_khalili",
+  "name": "Khan el-Khalili Bazaar",
+  "city": "Cairo",
+  "lat": 30.0477,
+  "lon": 31.2623,
+  "visit_hours": 2.0,
+  "price_egp": 0,
+  "open": "10:00-23:00",
+  "tags": [
+   "shopping",
+   "culture",
+   "food"
+  ]
+ },
+ {
+  "id": "al_muizz",
+  "name": "Al-Muizz Street",
+  "city": "Cairo",
+  "lat": 30.05,
+  "lon": 31.2617,
+  "visit_hours": 1.5,
+  "price_egp": 0,
+  "open": "all day",
+  "tags": [
+   "islamic",
+   "architecture",
+   "culture"
+  ]
+ },
+ {
+  "id": "coptic_cairo",
+  "name": "Coptic Cairo (Hanging Church, Ben Ezra)",
+  "city": "Cairo",
+  "lat": 30.0054,
+  "lon": 31.2302,
+  "visit_hours": 2.0,
+  "price_egp": 0,
+  "open": "09:00-16:00",
+  "tags": [
+   "religious",
+   "history",
+   "culture"
+  ]
+ },
+ {
+  "id": "al_azhar_park",
+  "name": "Al-Azhar Park",
+  "city": "Cairo",
+  "lat": 30.041,
+  "lon": 31.265,
+  "visit_hours": 1.5,
+  "price_egp": 50,
+  "open": "09:00-23:00",
+  "tags": [
+   "nature",
+   "views",
+   "relax"
+  ]
+ },
+ {
+  "id": "cairo_tower",
+  "name": "Cairo Tower",
+  "city": "Cairo",
+  "lat": 30.0459,
+  "lon": 31.2243,
+  "visit_hours": 1.0,
+  "price_egp": 350,
+  "open": "09:00-00:00",
+  "tags": [
+   "views"
+  ]
+ },
+ {
+  "id": "qaitbay",
+  "name": "Citadel of Qaitbay",
+  "city": "Alexandria",
+  "lat": 31.214,
+  "lon": 29.8856,
+  "visit_hours": 1.5,
+  "price_egp": 300,
+  "open": "09:00-17:00",
+  "tags": [
+   "history",
+   "sea",
+   "views"
+  ]
+ },
+ {
+  "id": "bibliotheca",
+  "name": "Bibliotheca Alexandrina",
+  "city": "Alexandria",
+  "lat": 31.2089,
+  "lon": 29.9092,
+  "visit_hours": 2.0,
+  "price_egp": 200,
+  "open": "10:00-19:00",
+  "tags": [
+   "museum",
+   "culture"
+  ]
+ },
+ {
+  "id": "kom_el_shoqafa",
+  "name": "Catacombs of Kom el Shoqafa",
+  "city": "Alexandria",
+  "lat": 31.1784,
+  "lon": 29.893,
+  "visit_hours": 1.0,
+  "price_egp": 300,
+  "open": "09:00-17:00",
+  "tags": [
+   "history",
+   "tombs"
+  ]
+ },
+ {
+  "id": "montaza",
+  "name": "Montaza Palace Gardens",
+  "city": "Alexandria",
+  "lat": 31.2886,
+  "lon": 30.016,
+  "visit_hours": 2.0,
+  "price_egp": 50,
+  "open": "08:00-22:00",
+  "tags": [
+   "nature",
+   "sea",
+   "relax"
+  ]
+ },
+ {
+  "id": "alex_corniche",
+  "name": "Alexandria Corniche & seafood",
+  "city": "Alexandria",
+  "lat": 31.205,
+  "lon": 29.916,
+  "visit_hours": 1.5,
+  "price_egp": 0,
+  "open": "all day",
+  "tags": [
+   "food",
+   "sea",
+   "relax"
+  ]
+ },
+ {
+  "id": "karnak",
+  "name": "Karnak Temple Complex",
+  "city": "Luxor",
+  "lat": 25.7188,
+  "lon": 32.6573,
+  "visit_hours": 3.0,
+  "price_egp": 600,
+  "open": "06:00-17:30",
+  "tags": [
+   "history",
+   "temples",
+   "iconic"
+  ]
+ },
+ {
+  "id": "luxor_temple",
+  "name": "Luxor Temple",
+  "city": "Luxor",
+  "lat": 25.6995,
+  "lon": 32.6391,
+  "visit_hours": 1.5,
+  "price_egp": 500,
+  "open": "06:00-21:00",
+  "tags": [
+   "history",
+   "temples",
+   "night"
+  ]
+ },
+ {
+  "id": "luxor_museum",
+  "name": "Luxor Museum",
+  "city": "Luxor",
+  "lat": 25.7073,
+  "lon": 32.644,
+  "visit_hours": 1.5,
+  "price_egp": 300,
+  "open": "09:00-21:00",
+  "tags": [
+   "history",
+   "museum"
+  ]
+ },
+ {
+  "id": "valley_kings",
+  "name": "Valley of the Kings",
+  "city": "Luxor",
+  "lat": 25.7402,
+  "lon": 32.6014,
+  "visit_hours": 3.0,
+  "price_egp": 750,
+  "open": "06:00-17:00",
+  "tags": [
+   "history",
+   "tombs",
+   "iconic"
+  ]
+ },
+ {
+  "id": "hatshepsut",
+  "name": "Temple of Hatshepsut",
+  "city": "Luxor",
+  "lat": 25.738,
+  "lon": 32.6065,
+  "visit_hours": 1.5,
+  "price_egp": 440,
+  "open": "06:00-17:00",
+  "tags": [
+   "history",
+   "temples"
+  ]
+ },
+ {
+  "id": "colossi_memnon",
+  "name": "Colossi of Memnon",
+  "city": "Luxor",
+  "lat": 25.7206,
+  "lon": 32.6105,
+  "visit_hours": 0.5,
+  "price_egp": 0,
+  "open": "all day",
+  "tags": [
+   "history"
+  ]
+ },
+ {
+  "id": "medinet_habu",
+  "name": "Medinet Habu",
+  "city": "Luxor",
+  "lat": 25.7195,
+  "lon": 32.6007,
+  "visit_hours": 1.5,
+  "price_egp": 300,
+  "open": "06:00-17:00",
+  "tags": [
+   "history",
+   "temples"
+  ]
+ },
+ {
+  "id": "luxor_balloon",
+  "name": "Hot-air balloon over the West Bank",
+  "city": "Luxor",
+  "lat": 25.73,
+  "lon": 32.61,
+  "visit_hours": 3.0,
+  "price_egp": 5000,
+  "open": "sunrise",
+  "tags": [
+   "adventure",
+   "views"
+  ]
+ },
+ {
+  "id": "philae",
+  "name": "Philae Temple",
+  "city": "Aswan",
+  "lat": 24.0255,
+  "lon": 32.8844,
+  "visit_hours": 2.0,
+  "price_egp": 550,
+  "open": "07:00-16:00",
+  "tags": [
+   "history",
+   "temples",
+   "iconic"
+  ]
+ },
+ {
+  "id": "unfinished_obelisk",
+  "name": "Unfinished Obelisk",
+  "city": "Aswan",
+  "lat": 24.0773,
+  "lon": 32.8962,
+  "visit_hours": 0.75,
+  "price_egp": 200,
+  "open": "07:00-17:00",
+  "tags": [
+   "history"
+  ]
+ },
+ {
+  "id": "high_dam",
+  "name": "Aswan High Dam",
+  "city": "Aswan",
+  "lat": 23.9707,
+  "lon": 32.878,
+  "visit_hours": 0.5,
+  "price_egp": 100,
+  "open": "07:00-17:00",
+  "tags": [
+   "engineering",
+   "views"
+  ]
+ },
+ {
+  "id": "nubian_village",
+  "name": "Nubian Village (Gharb Soheil)",
+  "city": "Aswan",
+  "lat": 24.065,
+  "lon": 32.87,
+  "visit_hours": 3.0,
+  "price_egp": 0,
+  "open": "all day",
+  "tags": [
+   "culture",
+   "food",
+   "relax"
+  ]
+ },
+ {
+  "id": "felucca_aswan",
+  "name": "Sunset felucca sail",
+  "city": "Aswan",
+  "lat": 24.089,
+  "lon": 32.888,
+  "visit_hours": 1.5,
+  "price_egp": 750,
+  "open": "all day",
+  "tags": [
+   "nile",
+   "relax"
+  ]
+ },
+ {
+  "id": "elephantine",
+  "name": "Elephantine Island & Nilometer",
+  "city": "Aswan",
+  "lat": 24.087,
+  "lon": 32.887,
+  "visit_hours": 1.5,
+  "price_egp": 200,
+  "open": "08:00-17:00",
+  "tags": [
+   "history",
+   "nile"
+  ]
+ },
+ {
+  "id": "abu_simbel",
+  "name": "Abu Simbel Temples",
+  "city": "Abu Simbel",
+  "lat": 22.3372,
+  "lon": 31.6258,
+  "visit_hours": 2.5,
+  "price_egp": 750,
+  "open": "05:00-18:00",
+  "tags": [
+   "history",
+   "temples",
+   "iconic"
+  ]
+ },
+ {
+  "id": "kom_ombo",
+  "name": "Kom Ombo Temple",
+  "city": "Kom Ombo",
+  "lat": 24.452,
+  "lon": 32.9283,
+  "visit_hours": 1.0,
+  "price_egp": 300,
+  "open": "07:00-20:00",
+  "tags": [
+   "history",
+   "temples"
+  ]
+ },
+ {
+  "id": "edfu",
+  "name": "Edfu Temple of Horus",
+  "city": "Edfu",
+  "lat": 24.9779,
+  "lon": 32.8736,
+  "visit_hours": 1.5,
+  "price_egp": 450,
+  "open": "07:00-20:00",
+  "tags": [
+   "history",
+   "temples"
+  ]
+ },
+ {
+  "id": "giftun",
+  "name": "Giftun Island snorkelling trip",
+  "city": "Hurghada",
+  "lat": 27.2,
+  "lon": 33.95,
+  "visit_hours": 7.0,
+  "price_egp": 1750,
+  "open": "08:30-16:30",
+  "tags": [
+   "beach",
+   "snorkelling",
+   "sea"
+  ]
+ },
+ {
+  "id": "hurghada_marina",
+  "name": "Hurghada Marina",
+  "city": "Hurghada",
+  "lat": 27.223,
+  "lon": 33.842,
+  "visit_hours": 2.0,
+  "price_egp": 0,
+  "open": "all day",
+  "tags": [
+   "food",
+   "relax",
+   "nightlife"
+  ]
+ },
+ {
+  "id": "hurghada_diving",
+  "name": "Two-dive day trip",
+  "city": "Hurghada",
+  "lat": 27.23,
+  "lon": 33.85,
+  "visit_hours": 7.0,
+  "price_egp": 3000,
+  "open": "08:00-16:00",
+  "tags": [
+   "diving",
+   "sea"
+  ]
+ },
+ {
+  "id": "el_gouna",
+  "name": "El Gouna lagoons",
+  "city": "El Gouna",
+  "lat": 27.394,
+  "lon": 33.678,
+  "visit_hours": 4.0,
+  "price_egp": 0,
+  "open": "all day",
+  "tags": [
+   "beach",
+   "kitesurfing",
+   "relax"
+  ]
+ },
+ {
+  "id": "abu_dabbab",
+  "name": "Abu Dabbab Bay (turtles)",
+  "city": "Marsa Alam",
+  "lat": 25.34,
+  "lon": 34.73,
+  "visit_hours": 4.0,
+  "price_egp": 500,
+  "open": "08:00-17:00",
+  "tags": [
+   "snorkelling",
+   "sea",
+   "wildlife"
+  ]
+ },
+ {
+  "id": "wadi_el_gemal",
+  "name": "Wadi el Gemal National Park",
+  "city": "Marsa Alam",
+  "lat": 24.67,
+  "lon": 35.08,
+  "visit_hours": 5.0,
+  "price_egp": 300,
+  "open": "08:00-17:00",
+  "tags": [
+   "nature",
+   "desert"
+  ]
+ },
+ {
+  "id": "ras_mohammed",
+  "name": "Ras Mohammed National Park",
+  "city": "Sharm El Sheikh",
+  "lat": 27.73,
+  "lon": 34.25,
+  "visit_hours": 7.0,
+  "price_egp": 2000,
+  "open": "08:00-17:00",
+  "tags": [
+   "diving",
+   "snorkelling",
+   "sea"
+  ]
+ },
+ {
+  "id": "naama_bay",
+  "name": "Naama Bay",
+  "city": "Sharm El Sheikh",
+  "lat": 27.913,
+  "lon": 34.33,
+  "visit_hours": 2.0,
+  "price_egp": 0,
+  "open": "all day",
+  "tags": [
+   "beach",
+   "nightlife",
+   "food"
+  ]
+ },
+ {
+  "id": "blue_hole",
+  "name": "Blue Hole (Dahab)",
+  "city": "Dahab",
+  "lat": 28.5722,
+  "lon": 34.5372,
+  "visit_hours": 4.0,
+  "price_egp": 100,
+  "open": "08:00-17:00",
+  "tags": [
+   "snorkelling",
+   "diving",
+   "sea"
+  ]
+ },
+ {
+  "id": "dahab_lagoon",
+  "name": "Dahab Lagoon & seafront",
+  "city": "Dahab",
+  "lat": 28.49,
+  "lon": 34.513,
+  "visit_hours": 3.0,
+  "price_egp": 0,
+  "open": "all day",
+  "tags": [
+   "relax",
+   "windsurfing",
+   "food"
+  ]
+ },
+ {
+  "id": "mount_sinai",
+  "name": "Mount Sinai sunrise hike",
+  "city": "St. Catherine",
+  "lat": 28.539,
+  "lon": 33.975,
+  "visit_hours": 8.0,
+  "price_egp": 1500,
+  "open": "night",
+  "tags": [
+   "hiking",
+   "religious",
+   "adventure"
+  ]
+ },
+ {
+  "id": "st_catherine",
+  "name": "St. Catherine's Monastery",
+  "city": "St. Catherine",
+  "lat": 28.556,
+  "lon": 33.976,
+  "visit_hours": 1.5,
+  "price_egp": 0,
+  "open": "09:00-12:00",
+  "tags": [
+   "religious",
+   "history"
+  ]
+ },
+ {
+  "id": "coloured_canyon",
+  "name": "Coloured Canyon",
+  "city": "Nuweiba",
+  "lat": 28.93,
+  "lon": 34.43,
+  "visit_hours": 4.0,
+  "price_egp": 1250,
+  "open": "08:00-15:00",
+  "tags": [
+   "hiking",
+   "nature"
+  ]
+ },
+ {
+  "id": "siwa_shali",
+  "name": "Shali Fortress & Siwa town",
+  "city": "Siwa",
+  "lat": 29.2032,
+  "lon": 25.5195,
+  "visit_hours": 2.0,
+  "price_egp": 0,
+  "open": "all day",
+  "tags": [
+   "history",
+   "culture",
+   "desert"
+  ]
+ },
+ {
+  "id": "siwa_oracle",
+  "name": "Temple of the Oracle of Amun",
+  "city": "Siwa",
+  "lat": 29.201,
+  "lon": 25.545,
+  "visit_hours": 1.0,
+  "price_egp": 100,
+  "open": "09:00-17:00",
+  "tags": [
+   "history"
+  ]
+ },
+ {
+  "id": "siwa_great_sand_sea",
+  "name": "Great Sand Sea 4x4 safari",
+  "city": "Siwa",
+  "lat": 29.1,
+  "lon": 25.4,
+  "visit_hours": 5.0,
+  "price_egp": 2000,
+  "open": "afternoon",
+  "tags": [
+   "desert",
+   "adventure"
+  ]
+ },
+ {
+  "id": "white_desert",
+  "name": "White Desert camping safari",
+  "city": "Bahariya",
+  "lat": 27.3,
+  "lon": 28.0,
+  "visit_hours": 20.0,
+  "price_egp": 7500,
+  "open": "overnight",
+  "tags": [
+   "desert",
+   "adventure",
+   "camping"
+  ]
+ },
+ {
+  "id": "wadi_el_hitan",
+  "name": "Wadi el-Hitan (Valley of the Whales)",
+  "city": "Fayoum",
+  "lat": 29.27,
+  "lon": 30.04,
+  "visit_hours": 2.5,
+  "price_egp": 300,
+  "open": "08:00-17:00",
+  "tags": [
+   "nature",
+   "fossils",
+   "desert"
+  ]
+ },
+ {
+  "id": "wadi_el_rayan",
+  "name": "Wadi el-Rayan lakes & waterfalls",
+  "city": "Fayoum",
+  "lat": 29.2,
+  "lon": 30.4,
+  "visit_hours": 2.0,
+  "price_egp": 100,
+  "open": "08:00-17:00",
+  "tags": [
+   "nature",
+   "relax"
+  ]
+ },
+ {
+  "id": "tunis_village",
+  "name": "Tunis Village pottery",
+  "city": "Fayoum",
+  "lat": 29.41,
+  "lon": 30.61,
+  "visit_hours": 1.5,
+  "price_egp": 0,
+  "open": "all day",
+  "tags": [
+   "culture",
+   "shopping"
+  ]
+ }
+]

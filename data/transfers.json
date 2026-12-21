@@ -1,0 +1,217 @@
+{
+ "transfers": [
+  {
+   "from": "Cairo",
+   "to": "Giza",
+   "hours": 1.0,
+   "usd": 5,
+   "mode": "car"
+  },
+  {
+   "from": "Cairo",
+   "to": "Alexandria",
+   "hours": 3.0,
+   "usd": 10,
+   "mode": "train"
+  },
+  {
+   "from": "Cairo",
+   "to": "Luxor",
+   "hours": 4.5,
+   "usd": 90,
+   "mode": "flight (or overnight sleeper train)"
+  },
+  {
+   "from": "Cairo",
+   "to": "Aswan",
+   "hours": 4.5,
+   "usd": 100,
+   "mode": "flight"
+  },
+  {
+   "from": "Cairo",
+   "to": "Hurghada",
+   "hours": 4.5,
+   "usd": 80,
+   "mode": "flight"
+  },
+  {
+   "from": "Cairo",
+   "to": "Sharm El Sheikh",
+   "hours": 4.5,
+   "usd": 90,
+   "mode": "flight"
+  },
+  {
+   "from": "Cairo",
+   "to": "Dahab",
+   "hours": 8.5,
+   "usd": 20,
+   "mode": "bus"
+  },
+  {
+   "from": "Cairo",
+   "to": "Siwa",
+   "hours": 10.0,
+   "usd": 25,
+   "mode": "bus/car"
+  },
+  {
+   "from": "Cairo",
+   "to": "Bahariya",
+   "hours": 5.0,
+   "usd": 15,
+   "mode": "car/bus"
+  },
+  {
+   "from": "Cairo",
+   "to": "Fayoum",
+   "hours": 2.0,
+   "usd": 10,
+   "mode": "car"
+  },
+  {
+   "from": "Cairo",
+   "to": "Marsa Alam",
+   "hours": 4.5,
+   "usd": 110,
+   "mode": "flight"
+  },
+  {
+   "from": "Giza",
+   "to": "Alexandria",
+   "hours": 3.0,
+   "usd": 10,
+   "mode": "car"
+  },
+  {
+   "from": "Giza",
+   "to": "Luxor",
+   "hours": 10.0,
+   "usd": 100,
+   "mode": "overnight sleeper train"
+  },
+  {
+   "from": "Giza",
+   "to": "Fayoum",
+   "hours": 1.5,
+   "usd": 10,
+   "mode": "car"
+  },
+  {
+   "from": "Luxor",
+   "to": "Aswan",
+   "hours": 3.0,
+   "usd": 15,
+   "mode": "train/car"
+  },
+  {
+   "from": "Luxor",
+   "to": "Edfu",
+   "hours": 1.75,
+   "usd": 10,
+   "mode": "car"
+  },
+  {
+   "from": "Luxor",
+   "to": "Hurghada",
+   "hours": 4.0,
+   "usd": 25,
+   "mode": "car/bus"
+  },
+  {
+   "from": "Luxor",
+   "to": "Marsa Alam",
+   "hours": 4.5,
+   "usd": 35,
+   "mode": "car"
+  },
+  {
+   "from": "Aswan",
+   "to": "Abu Simbel",
+   "hours": 3.5,
+   "usd": 25,
+   "mode": "car (convoy) or 45-min flight"
+  },
+  {
+   "from": "Aswan",
+   "to": "Kom Ombo",
+   "hours": 1.0,
+   "usd": 8,
+   "mode": "car"
+  },
+  {
+   "from": "Aswan",
+   "to": "Edfu",
+   "hours": 2.0,
+   "usd": 10,
+   "mode": "car"
+  },
+  {
+   "from": "Kom Ombo",
+   "to": "Edfu",
+   "hours": 1.0,
+   "usd": 8,
+   "mode": "car"
+  },
+  {
+   "from": "Hurghada",
+   "to": "El Gouna",
+   "hours": 0.5,
+   "usd": 5,
+   "mode": "car"
+  },
+  {
+   "from": "Hurghada",
+   "to": "Marsa Alam",
+   "hours": 3.5,
+   "usd": 25,
+   "mode": "car/bus"
+  },
+  {
+   "from": "Sharm El Sheikh",
+   "to": "Dahab",
+   "hours": 1.25,
+   "usd": 10,
+   "mode": "car"
+  },
+  {
+   "from": "Dahab",
+   "to": "St. Catherine",
+   "hours": 2.0,
+   "usd": 15,
+   "mode": "car"
+  },
+  {
+   "from": "Dahab",
+   "to": "Nuweiba",
+   "hours": 1.0,
+   "usd": 10,
+   "mode": "car"
+  },
+  {
+   "from": "Sharm El Sheikh",
+   "to": "St. Catherine",
+   "hours": 3.0,
+   "usd": 20,
+   "mode": "car"
+  }
+ ],
+ "day_trip_from": {
+  "Abu Simbel": "Aswan",
+  "Kom Ombo": "Aswan",
+  "Edfu": "Luxor",
+  "Giza": "Cairo",
+  "Cairo": "Giza",
+  "Fayoum": "Cairo",
+  "El Gouna": "Hurghada",
+  "St. Catherine": "Dahab",
+  "Nuweiba": "Dahab",
+  "Dahab": "Sharm El Sheikh"
+ },
+ "daily_cost_usd": {
+  "budget": 40,
+  "mid": 110,
+  "luxury": 300
+ }
+}

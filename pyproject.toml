@@ -1,0 +1,22 @@
+[project]
+name = "egypt-travel-agentic-rag"
+version = "1.0.0"
+description = "Rehla, Egypt Travel Intelligence: agentic RAG with LangChain, LangGraph, human-in-the-loop and a LoRA router"
+requires-python = ">=3.10"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src", "."]
+
+[tool.ruff]
+line-length = 140
+src = ["src"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B"]
+ignore = ["E731", "E702", "B905"]
+
+[tool.ruff.lint.per-file-ignores]
+# inline SVG illustrations and CSS / HTML snippets for the Streamlit UI
+"app/ui/*" = ["E501"]
+"app/views/*" = ["E501"]

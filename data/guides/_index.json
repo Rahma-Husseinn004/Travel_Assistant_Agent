@@ -1,0 +1,66 @@
+{
+ "cairo": {
+  "region": "Cairo",
+  "topic": "destination"
+ },
+ "giza": {
+  "region": "Giza",
+  "topic": "destination"
+ },
+ "alexandria": {
+  "region": "Alexandria",
+  "topic": "destination"
+ },
+ "luxor": {
+  "region": "Luxor",
+  "topic": "destination"
+ },
+ "aswan": {
+  "region": "Aswan",
+  "topic": "destination"
+ },
+ "nile_cruise": {
+  "region": "Upper Egypt",
+  "topic": "transport"
+ },
+ "red_sea": {
+  "region": "Red Sea",
+  "topic": "destination"
+ },
+ "sinai": {
+  "region": "Sinai",
+  "topic": "destination"
+ },
+ "western_desert": {
+  "region": "Western Desert",
+  "topic": "destination"
+ },
+ "basics": {
+  "region": "Egypt",
+  "topic": "practical"
+ },
+ "transport": {
+  "region": "Egypt",
+  "topic": "transport"
+ },
+ "budget": {
+  "region": "Egypt",
+  "topic": "budget"
+ },
+ "seasons": {
+  "region": "Egypt",
+  "topic": "weather"
+ },
+ "food": {
+  "region": "Egypt",
+  "topic": "food"
+ },
+ "safety": {
+  "region": "Egypt",
+  "topic": "safety"
+ },
+ "itineraries": {
+  "region": "Egypt",
+  "topic": "itinerary"
+ }
+}
