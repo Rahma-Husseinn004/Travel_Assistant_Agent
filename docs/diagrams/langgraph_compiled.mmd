@@ -1,0 +1,58 @@
+---
+config:
+  flowchart:
+    curve: linear
+---
+graph TD;
+	__start__([<p>__start__</p>]):::first
+	router(router)
+	general_chat(general_chat)
+	out_of_scope(out_of_scope)
+	facts_lookup(facts_lookup)
+	retrieve(retrieve)
+	grade_documents(grade_documents)
+	rewrite_query(rewrite_query)
+	generate_answer(generate_answer)
+	grade_answer(grade_answer)
+	extract_requirements(extract_requirements)
+	prepare_clarification(prepare_clarification)
+	ask_clarification(ask_clarification)
+	plan_itinerary(plan_itinerary)
+	validate_itinerary(validate_itinerary)
+	render_itinerary(render_itinerary)
+	human_review(human_review)
+	finalize(finalize)
+	__end__([<p>__end__</p>]):::last
+	__start__ --> router;
+	ask_clarification --> extract_requirements;
+	extract_requirements -.-> prepare_clarification;
+	extract_requirements -.-> retrieve;
+	facts_lookup -.-> generate_answer;
+	facts_lookup -.-> retrieve;
+	general_chat --> finalize;
+	generate_answer --> grade_answer;
+	grade_answer -.-> finalize;
+	grade_answer -.-> generate_answer;
+	grade_answer -.-> rewrite_query;
+	grade_documents -.-> generate_answer;
+	grade_documents -.-> plan_itinerary;
+	grade_documents -.-> rewrite_query;
+	human_review -.-> finalize;
+	human_review -.-> plan_itinerary;
+	out_of_scope --> finalize;
+	plan_itinerary --> validate_itinerary;
+	prepare_clarification --> ask_clarification;
+	render_itinerary --> human_review;
+	retrieve --> grade_documents;
+	rewrite_query --> retrieve;
+	router -.-> extract_requirements;
+	router -.-> facts_lookup;
+	router -.-> general_chat;
+	router -.-> out_of_scope;
+	router -.-> retrieve;
+	validate_itinerary -.-> plan_itinerary;
+	validate_itinerary -.-> render_itinerary;
+	finalize --> __end__;
+	classDef default fill:#f2f0ff,line-height:1.2
+	classDef first fill-opacity:0
+	classDef last fill:#bfb6fc
